@@ -1,9 +1,13 @@
 # Boat GNC simulation study: SMC-RO guidance + internal-model LQR
-<img width="1920" height="770" alt="boat_rend_4" src="https://github.com/user-attachments/assets/48c1ac1b-b4c7-4807-a8b1-bd5b58821bf4" />
-<img width="1920" height="770" alt="boat_rend_3" src="https://github.com/user-attachments/assets/3da5d322-a7be-4ebb-b393-8993b0fd36b7" />
-<img width="1920" height="770" alt="boat_rend_2" src="https://github.com/user-attachments/assets/4f18825e-9680-43ea-a82c-9c99964a6c5b" />
-<img width="1920" height="770" alt="boat_rend_1" src="https://github.com/user-attachments/assets/608f507d-0bff-4be9-98c8-c2ca93ff0f3e" />
 
+<img width="519" height="615" alt="boat_rend_4" src="https://github.com/user-attachments/assets/2e9da8a3-7f90-45ab-928f-d5395a92476b" />
+Orthographic view of the boat
+<img width="988" height="770" alt="boat_rend_3" src="https://github.com/user-attachments/assets/fb8601a4-adf1-4e6c-a19c-accaff0aaf70" />
+2 actuators in the boat
+<img width="1196" height="770" alt="boat_rend_2" src="https://github.com/user-attachments/assets/4ec53a22-d53c-47c3-95b8-836ec48f7950" />
+Lidar sensor in the boat
+<img width="971" height="770" alt="boat_rend_1" src="https://github.com/user-attachments/assets/5d3cc28a-c365-4816-b9b4-8190700767fd" />
+Boat with lid open and float ring
 
 Simulation of the full guidance, navigation and control loop for the 2.1 m x 0.8 m
 single-hull boat with one vectored thruster. 
