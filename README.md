@@ -15,7 +15,7 @@ Requires numpy, scipy and matplotlib. Outputs go to `results/`.
 
 ## One file per component
 
-| File | Block in the GNC diagram | Proposal section |
+| File | Block in the GNC diagram | Page Number |
 | --- | --- | --- |
 | `params.py` | all parameters (boat, guidance, control, navigation, simulation) | – |
 | `environment.py` | flight dynamics and environment: current, wind, depth profile, waves, dispersion relation, encounter frequency | 2 |
