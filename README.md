@@ -20,7 +20,9 @@ Simulation of the full guidance, navigation and control loop for the 2.1 m x 0.8
 single-hull boat with one vectored thruster. 
 
 The full report is available as `boat_gnc_report.pdf`
-The full CAD model is available as [CAD file link]([https://google.com](https://a360.co/4ArHvtc))
+The full CAD model is available as ;
+[CAD file link](https://a360.co/4ArHvtc)
+
 ```
 python main.py              # full study (about 6 min on 2 cores): nominal + ablations + 10 Monte Carlo runs
 python main.py --quick      # nominal study + ablations (about 1 min)
