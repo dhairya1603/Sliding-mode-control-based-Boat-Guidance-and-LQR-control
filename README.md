@@ -32,7 +32,7 @@ Requires numpy, scipy and matplotlib. Outputs go to `results/`.
 | `plotting.py` | figures | – |
 | `main.py` | the study | 9 |
 
-## Where the simulation departs from the written proposal
+## What is the Novelty over the current state-of-the-art NGC stack ?
 
 These were needed for the loop to work in simulation. Each one is a parameter, so it can be switched off.
 
