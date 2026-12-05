@@ -1,7 +1,9 @@
 # Boat GNC simulation study: SMC-RO guidance + internal-model LQR
 
 Simulation of the full guidance, navigation and control loop for the 2.1 m x 0.8 m
-single-hull boat with one vectored thruster. It follows the 6-page proposal.
+single-hull boat with one vectored thruster. 
+
+The full report is available as `boat_gnc_report.pdf`
 
 ```
 python main.py              # full study (about 6 min on 2 cores): nominal + ablations + 10 Monte Carlo runs
