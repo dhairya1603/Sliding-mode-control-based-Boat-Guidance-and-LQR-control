@@ -1,5 +1,9 @@
 # Boat GNC simulation study: SMC-RO guidance + internal-model LQR
-[Rough design of the boat]([https://example.com](https://drive.google.com/file/d/1LjyxCxAu9aUnOncjtTL6bHSqofCqMoZ8/view?usp=sharing))
+<img width="1920" height="770" alt="boat_rend_4" src="https://github.com/user-attachments/assets/48c1ac1b-b4c7-4807-a8b1-bd5b58821bf4" />
+<img width="1920" height="770" alt="boat_rend_3" src="https://github.com/user-attachments/assets/3da5d322-a7be-4ebb-b393-8993b0fd36b7" />
+<img width="1920" height="770" alt="boat_rend_2" src="https://github.com/user-attachments/assets/4f18825e-9680-43ea-a82c-9c99964a6c5b" />
+<img width="1920" height="770" alt="boat_rend_1" src="https://github.com/user-attachments/assets/608f507d-0bff-4be9-98c8-c2ca93ff0f3e" />
+
 
 Simulation of the full guidance, navigation and control loop for the 2.1 m x 0.8 m
 single-hull boat with one vectored thruster. 
