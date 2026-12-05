@@ -1,10 +1,11 @@
 # Boat GNC simulation study: SMC-RO guidance + internal-model LQR
+[Rough design of the boat]([https://example.com](https://drive.google.com/file/d/1LjyxCxAu9aUnOncjtTL6bHSqofCqMoZ8/view?usp=sharing))
 
 Simulation of the full guidance, navigation and control loop for the 2.1 m x 0.8 m
 single-hull boat with one vectored thruster. 
 
 The full report is available as `boat_gnc_report.pdf`
-
+The full CAD model is available as `Intro_to_robotics_boat_project.f3z`
 ```
 python main.py              # full study (about 6 min on 2 cores): nominal + ablations + 10 Monte Carlo runs
 python main.py --quick      # nominal study + ablations (about 1 min)
